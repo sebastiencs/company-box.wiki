@@ -1,6 +1,6 @@
+Instead of images, you can use real font icons:
 
-
-If you want to use icons-in-terminal, please visit [the homepage](https://github.com/sebastiencs/icons-in-terminal) and follow the instruction to install it.
+Please visit [the homepage](https://github.com/sebastiencs/icons-in-terminal) and follow the instruction to install it.
 
 Then you can set the following variables:
 ```el
