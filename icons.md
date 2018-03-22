@@ -1,6 +1,8 @@
-Instead of images, you can use real font icons:
+Instead of images, you can use real font icons.
+The advantage is that you can change the icon's color in `company-box`.
 
 Please visit [the homepage](https://github.com/sebastiencs/icons-in-terminal) and follow the instruction to install it.
+If you are on windows or another system where the installation script failed, you just need to install `build/icons-in-terminal.ttf` and add `build/icons-in-terminal.el` in your `load-path`
 
 Then you can set the following variables:
 ```el
