@@ -11,10 +11,10 @@ Then you can set the following variables:
 (setq company-box-icons-unknown 'fa_question_circle)
 
 (setq company-box-icons-elisp
-   '((fa_tag :face font-lock-function-name-face)
-     (fa_cog :face font-lock-variable-name-face)
-     (fa_cube :face font-lock-constant-face)
-     (md_color_lens :face font-lock-doc-face)))
+   '((fa_tag :face font-lock-function-name-face) ;; Function
+     (fa_cog :face font-lock-variable-name-face) ;; Variable
+     (fa_cube :face font-lock-constant-face) ;; Feature
+     (md_color_lens :face font-lock-doc-face))) ;; Face
 
 (setq company-box-icons-yasnippet 'fa_bookmark)
 
